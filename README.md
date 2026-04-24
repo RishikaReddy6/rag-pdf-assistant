@@ -57,7 +57,11 @@ pip install streamlit google-genai pypdf faiss-cpu numpy
 Set your Gemini API key:
 
 ```bash
+# Mac/Linux
 export GEMINI_API_KEY="your_api_key"
+
+# Windows (PowerShell)
+$env:GEMINI_API_KEY="your_api_key"
 ```
 
 ---
